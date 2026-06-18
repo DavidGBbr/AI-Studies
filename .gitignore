@@ -21,6 +21,7 @@ data/
 vectorstore/
 notes/
 memory.json
+.langgraph_api/
 
 # Editor and OS
 .DS_Store

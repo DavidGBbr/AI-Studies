@@ -34,7 +34,8 @@
 
 ## Current Status
 
-- **Lifecycle Phase**: INCEPTION
-- **Current Stage**: Main branch baseline prepared
-- **Next Stage**: Create first study branch after baseline commit
-- **Recommended Next Branch**: `structured-output`
+- **Lifecycle Phase**: CONSTRUCTION
+- **Current Stage**: `langgraph-basic` branch implemented with Ollama local LLM and locally verified
+- **Current Branch**: `langgraph-basic`
+- **Verification**: `uv run pytest` and `uv run python -m langgraph_basic "Preciso estudar LangGraph hoje"` with local `llama3.1:8b`
+- **Next Stage**: Review, commit, and continue with the next planned study branch when needed

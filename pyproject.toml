@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langgraph-basic-study"
+version = "0.1.0"
+description = "Projeto de estudo dos fundamentos de LangGraph com classificacao e roteamento de tarefas."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "langchain-ollama>=1.0,<2.0",
+  "langgraph>=1.0,<2.0",
+  "pydantic>=2.0,<3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "langgraph-cli[inmem]>=0.4,<0.5",
+  "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langgraph_basic"]
