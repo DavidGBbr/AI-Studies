@@ -33,3 +33,57 @@
 **Context**: Requirements refinement for the MCP study branch
 
 ---
+
+## Branch Start - MCP Basic
+
+**Timestamp**: 2026-06-18T13:47:43Z
+**User Input**: "Excelente, aogra que temos os projetos já mapeados, vamos dar commit no que temos de estrutura agora e vamos começar para branch mcp, pois é o conceito que estive estudando recentemente"
+**AI Response**: "Committed the main branch baseline, created the `mcp-basic` branch, and started the MCP local notes project covering tools, resources, prompts, server, client and host."
+**Context**: Start of MCP Basic branch implementation
+
+---
+
+## Build and Test - MCP Basic
+
+**Timestamp**: 2026-06-18T13:51:24Z
+**User Input**: "N/A - verification step"
+**AI Response**: "Installed the package with `python -m pip install -e .[dev]`, ran the MCP client demo successfully, and verified tests with `python -m pytest` returning 4 passed."
+**Context**: MCP Basic branch verification
+
+---
+
+## Requirements Refinement - MCP Resources
+
+**Timestamp**: 2026-06-18T14:17:23Z
+**User Input**: "Vamos fazer o seguinte, quanto a resources podemos expor para que serve a aplicação, o que é mcp e coisas do tipo"
+**AI Response**: "Redesigned the `mcp-basic` branch so resources expose educational context about the application purpose, MCP itself, capabilities, architecture and a study flow. The project now uses uv-oriented setup and an MCP Study Server instead of a notes domain."
+**Context**: MCP Basic branch redesign using AI-DLC requirements refinement
+
+---
+
+## Build and Test - MCP Study Server Redesign
+
+**Timestamp**: 2026-06-18T14:22:01Z
+**User Input**: "N/A - verification step"
+**AI Response**: "Created `.venv` with `uv venv`, installed dependencies with `uv pip install -e .[dev]`, verified tests with `uv run pytest` returning 7 passed, and validated the MCP stdio demo with `uv run python -m mcp_study_server.client_demo`."
+**Context**: MCP Basic redesigned branch verification
+
+---
+
+## Structure Update - MCP Capabilities
+
+**Timestamp**: 2026-06-18T14:32:45Z
+**User Input**: "quase perfeito, agora focando um pouco estrutura, vamos criar pastas onde vamos salvar cada resource/tool/prompt, para ficar mais organizado"
+**AI Response**: "Reorganized the MCP Study Server package into dedicated `resources/`, `tools/` and `prompts/` directories, keeping `server.py` focused on registering capabilities with FastMCP."
+**Context**: MCP Basic code organization refinement
+
+---
+
+## Documentation Update - MCP Inspector
+
+**Timestamp**: 2026-06-18T14:47:12Z
+**User Input**: "adicione isso também na documentação"
+**AI Response**: "Added a README section explaining how to open MCP Inspector with `uv run mcp dev src/mcp_study_server/server.py`, what URL to expect, which resources/tools/prompts to validate, and how to fall back to the client demo for troubleshooting."
+**Context**: MCP Basic developer workflow documentation
+
+---

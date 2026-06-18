@@ -13,6 +13,9 @@ Create a repository baseline for practical AI studies using AI-DLC. The reposito
 - Branches should share a consistent documentation template.
 - The study projects should use the same domain when possible: assistente de estudos.
 - The `mcp-basic` branch must cover Tools, Resources, Prompts and the MCP Server, Client and Host roles.
+- The `mcp-basic` branch must use `uv` with a local `.venv` for setup and execution.
+- The `mcp-basic` resources should expose educational context, including the application purpose, what MCP is, MCP capabilities and MCP architecture.
+- The `mcp-basic` implementation should organize MCP capabilities into dedicated `resources/`, `tools/` and `prompts/` directories.
 
 ## Non-Functional Requirements
 
